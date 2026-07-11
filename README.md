@@ -152,37 +152,7 @@ Claude AI was used to improve the application by:
 
 This demonstrates how AI can support developers in building cleaner, more user-friendly applications.
 
----
 
-# 📷 Screenshots
-
-## Application Home
-
-*(Add screenshot here)*
-
----
-
-## Sidebar
-
-*(Add screenshot here)*
-
----
-
-## Greeting Message
-
-*(Add screenshot here)*
-
----
-
-## Claude AI Prompt
-
-*(Add screenshot here)*
-
----
-
-## Claude AI Response
-
-*(Add screenshot here)*
 
 ---
 
